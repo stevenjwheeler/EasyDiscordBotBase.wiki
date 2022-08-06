@@ -25,7 +25,7 @@ Check your module is working and doing what you wanted it to do when you run the
 
 Congrats, you made a module! 🎉
 
-If you would like to share it with the community, see the "Sharing modules with the community" section.
+If you would like to share it with the community, see the [Sharing modules with the community](https://github.com/robotprobot/EasyDiscordBotBase/wiki/Module-creation,-importing-and-sharing#%EF%B8%8F-sharing-modules-with-the-community) section.
 
 ---
 
