@@ -24,6 +24,16 @@ If you need to turn off the bot, simply use the command ```npm run stop```.
 
 ---
 
+### 👀 Monitoring
+#### EasyDiscordBotBase can be monitored in two different ways: 
+
+On-server within a terminal by using the command ```npm run monitor```, which will show the process memory, CPU usage and logs.
+
+Remotely with the pm2.io service which shows much more advanced metrics and can be accessed from anywhere, using the command ```npm run monitor-remote``` to setup.
+
+---
+
+### 📋 Disclaimers
 >⚠️ EasyDiscordBotBase should not be used for illegal or immoral purposes, and should not be used to be disruptive in general. Think about others. The developers of the EasyDiscordBotBase will take no responsibility for the actions of custom module creators.
 
 > ⚠️ There is no warranty included or implied with EasyDiscordBotBase, and the creator will accept no liability for damage or loss. It is assumed that you have some technical competence and the ability to host a Discord bot server.
