@@ -1,7 +1,7 @@
 ### 👷 Creating custom modules
 >⚠️ EasyDiscordBotBase should not be used for illegal or immoral purposes. The developers of the EasyDiscordBotBase will take no responsibility for the actions of custom module creators.
 
-To create a module, take the template below, fill in the ```setName``` and ```setDescription``` and code what you want the bot to do in response into the ```await interaction.reply( );``` section (the [Discord.JS documentation](https://discordjs.guide/popular-topics/faq.html#legend) may come in handy here).
+To create a module, take the template below, fill in the ```setName``` and ```setDescription``` and code what you want the bot to do in response into the ```await interaction.reply( );``` section (the [Discord.JS documentation](https://discordjs.guide/popular-topics/faq.html#legend) may come in handy here). You can add require statements for libraries as needed at the top of the file.
 
 ```
 module.exports = {
