@@ -25,7 +25,7 @@ If you need to turn off the bot, simply use the command ```npm run stop```.
 ---
 
 ### 👀 Monitoring
-#### EasyDiscordBotBase can be monitored in two different ways: 
+EasyDiscordBotBase can be monitored in two different ways: 
 
 On-server within a terminal by using the command ```npm run monitor```, which will show the process memory, CPU usage and logs.
 
