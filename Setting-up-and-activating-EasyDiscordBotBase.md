@@ -1,4 +1,4 @@
-### 💽 Setup:
+### 💽 Setup
 > 📋 Manual requirements - Node 18.6.0 or greater is recommended. NPM (included with Node) and Git is required to run these commands. The installation process will take care of any other requirements automatically.
 
 1) Clone this repo using the command ```git clone <repo-link>``` and enter the folder.
