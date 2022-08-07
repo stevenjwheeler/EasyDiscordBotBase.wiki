@@ -19,6 +19,8 @@ module.exports = {
 }
 ```
 
+>☝️ Remember to add ```.setDMPermission(false);``` to the SlashCommandBuilder if your module should not be used within a DM with the bot!
+
 Save the file as the name of the module, for example, ```ping.js```.
 
 Place this file into your modules folder, stop your bot using ```npm run stop```, run ```npm run refresh-commands``` and restart your bot with ```npm run start```.
