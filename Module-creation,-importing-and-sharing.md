@@ -8,7 +8,7 @@ const { SlashCommandBuilder } = require('discord.js')
 
 module.exports = {
   data: new SlashCommandBuilder()
-    .setName('<module name>')
+    .setName('<module name (this is what the / command will be!)>')
     .setDescription('<a very short description for the user>'),
 
   async execute (interaction) {
