@@ -43,7 +43,7 @@ Just copy the code into a .js file and drop it into the modules folder of your i
 ### 🙋‍♂️ Sharing modules with the community
 >⚠️ Knowingly sharing malicious modules with the community could result in your account getting banned from the repo.
 
->✅ Any additional requirements that are not libraries (such as additional .js files or jsons) must be stored in the ```module-dependencies/<module name>``` folder for your module.
+>✅ Any additional requirements (such as additional .js files or jsons) must be stored in the ```module-dependencies/<module name>``` folder for your module.
 
 To share a module with the community, make sure that it has the follwing code entered above ```module.exports``` in your modules JS file:
 ```
