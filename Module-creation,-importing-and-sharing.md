@@ -57,7 +57,7 @@ To share a module with the community, make sure that it has the follwing code en
 ```
 Your module MUST contain this information.
 
-Once your module is ready to be shared, simply create a post in the "Share your modules!" section of the GitHub discussions advertising your module! Don't forget to include the raw code for the module itself, and remember to tell the user about any additional requirements to run the module!
+Once your module is ready to be shared, simply create a post in the "Share your modules!" section of the GitHub discussions advertising your module! Don't forget to include the raw code for the module itself (we recommend using [GitHub Gists](https://gist.github.com/) to make a public gist and then add the link to your post!) and remember to tell the user about any additional requirements to run the module!
 
 ---
 
